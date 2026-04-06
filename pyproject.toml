@@ -1,0 +1,21 @@
+[project]
+name = "main"
+version = "0.1.0"
+description = "Minimal local LlamaIndex agent built with uv"
+readme = "README.md"
+authors = [
+    { name = "Najeeb Aqel", email = "najeebaqel@ieee.org" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "llama-index>=0.14.20",
+    "llama-index-llms-openai>=0.7.5",
+    "python-dotenv>=1.2.2",
+]
+
+[project.scripts]
+main = "main:main"
+
+[build-system]
+requires = ["uv_build>=0.11.3,<0.12.0"]
+build-backend = "uv_build"
